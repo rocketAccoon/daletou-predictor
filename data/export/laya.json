@@ -1329,6 +1329,67 @@
   },
   "decisions": [
     {
+      "issue": "26150",
+      "selected_model": "bayesian",
+      "label": "贝叶斯",
+      "front": [
+        2,
+        8,
+        11,
+        13,
+        20
+      ],
+      "back": [
+        1,
+        7
+      ],
+      "score": 0.195,
+      "model_version": "daletou-decision-v1",
+      "trained_through_issue": "26116",
+      "candidate_scores": [
+        {
+          "model": "random",
+          "score": 0.0779
+        },
+        {
+          "model": "frequency",
+          "score": 0.0977
+        },
+        {
+          "model": "bayesian",
+          "score": 0.195
+        },
+        {
+          "model": "markov",
+          "score": 0.0771
+        },
+        {
+          "model": "xgboost",
+          "score": 0.1136
+        },
+        {
+          "model": "lstm",
+          "score": 0.0368
+        },
+        {
+          "model": "transformer",
+          "score": 0.0598
+        },
+        {
+          "model": "genetic",
+          "score": 0.0835
+        },
+        {
+          "model": "ensemble",
+          "score": 0.0614
+        }
+      ],
+      "kind": "prospective",
+      "result": null,
+      "decided_at": "2026-12-28T13:48:31.992466+00:00",
+      "source_sha256": "0877fd6e3ceb07c1c16723d22d80254bf3ebbb8057d61d00cb48a3b58d69ec79"
+    },
+    {
       "issue": "26149",
       "selected_model": "xgboost",
       "label": "XGBoost",
@@ -1385,9 +1446,30 @@
         }
       ],
       "kind": "prospective",
-      "result": null,
+      "result": {
+        "front_hit": 1,
+        "back_hit": 0,
+        "level": null,
+        "amount": 0,
+        "amount_basis": "estimated_rule_schedule"
+      },
       "decided_at": "2026-12-26T16:03:35.785188+00:00",
-      "source_sha256": "006512b5461a1c8bdfe27c0bb917b656283526dbe02e92845e6f1fe3f8dec7f3"
+      "source_sha256": "006512b5461a1c8bdfe27c0bb917b656283526dbe02e92845e6f1fe3f8dec7f3",
+      "real": {
+        "front": [
+          1,
+          15,
+          18,
+          23,
+          33
+        ],
+        "back": [
+          6,
+          7
+        ],
+        "date": "2026-12-28"
+      },
+      "evaluated_at": "2026-12-28T13:47:50.386920+00:00"
     },
     {
       "issue": "26148",
@@ -4319,7 +4401,7 @@
       "trained_through_issue": "26098"
     }
   ],
-  "generated_at": "2026-12-26T16:03:35+00:00",
+  "generated_at": "2026-12-28T13:48:31+00:00",
   "active_model": {
     "version": "daletou-decision-v1",
     "model_path": "~/laya-lab/models/daletou-decision-v1",
