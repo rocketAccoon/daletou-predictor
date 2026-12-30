@@ -1,7 +1,7 @@
 {
-  "last_trained_issue": "26149",
-  "last_loss": 0.2327307785977749,
-  "updates": 33,
+  "last_trained_issue": "26150",
+  "last_loss": 0.22518133013689817,
+  "updates": 34,
   "mode": "incremental",
   "money_feature_version": 2
 }
